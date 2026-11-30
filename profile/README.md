@@ -5,11 +5,11 @@
 
 We help companies turn complex business processes into reliable digital infrastructure: from AI agents and backend systems to financial integrations, automation pipelines, and production-ready platforms.
 
-🌐About: (https://development.dada-tuda.ru?utm_source=github)
+🌐 [About us ](https://development.dada-tuda.ru?utm_source=github)
 --- 
 Products 
 
-- ☁️ *Dada Cloud* (https://cloud.dada-tuda.ru?utm_source=github)
+- ☁️ [*Dada Cloud* ](https://cloud.dada-tuda.ru?utm_source=github)
 ---
 Cases:
 - 🤖 [FinCore CRM](https://fin-core.pro?utm_source=github)
